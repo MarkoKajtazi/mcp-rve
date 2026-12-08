@@ -1,7 +1,7 @@
 [project]
 name = "mcp-rve"
 version = "0.1.0"
-description = "Add your description here"
+description = "Runtime security enforcement for local MCP servers: gateway authorization, strace monitoring and Bubblewrap sandboxing (diploma thesis prototype)"
 readme = "README.md"
 authors = [
     { name = "MarkoKajtazi", email = "marko.kajtazi@students.finki.ukim.mk" }
